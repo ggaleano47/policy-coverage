@@ -1,0 +1,17 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+.idea/
+*.iml
+out/
+.vscode/
+.DS_Store
+
+# Thread dumps, heap dumps and JFR recordings stay local; excerpts go in docs/incidents.
+dumps/
+*.hprof
+*.jfr
+
+# Private notes
+private/*
